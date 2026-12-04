@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:13:54Z",
+ "generated": "2026-12-04T06:14:15Z",
  "latest": {
   "pravo-kabardino-balkaria|russia/kabardino-balkaria/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 651,
     "source_in_scope": 651
    },
-   "check_id": "ru-pravo-kabardino-balkaria-20261203T052534Z",
+   "check_id": "ru-pravo-kabardino-balkaria-20261204T052503Z",
    "commits": null,
    "corpus": "russia/kabardino-balkaria/acts",
    "error": null,
-   "finished": "2026-12-03T05:25:59Z",
+   "finished": "2026-12-04T05:25:27Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region07: 651 law-type documents listed (every page read); 651 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "651 law-type documents in block region07; newest published 2026-12-01",
    "source": "pravo-kabardino-balkaria",
-   "started": "2026-12-03T05:25:34Z",
+   "started": "2026-12-04T05:25:03Z",
    "unexplained": 0,
    "update": {
     "parts": []
