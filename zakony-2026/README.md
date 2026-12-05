@@ -1,6 +1,6 @@
 # Kabardino-Balkarian Republic: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 17 versions, from 2026-01-03 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region07>
+Законы 2026 · 18 versions, from 2026-01-03 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region07>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -38,6 +38,12 @@
 | Закон № 39-РЗ | [39-rz.md](39-rz.md) | 1 | 2026-11-30 |
 | Закон № 4-РЗ | [4-rz.md](4-rz.md) | 1 | 2026-03-10 |
 | Закон № 40-РЗ | [40-rz.md](40-rz.md) | 1 | 2026-12-01 |
+| Закон № 41-РЗ | [41-rz.md](41-rz.md) | 1 | 2026-12-04 |
+| Закон № 42-РЗ | [42-rz.md](42-rz.md) | 1 | 2026-12-04 |
+| Закон № 43-РЗ | [43-rz.md](43-rz.md) | 1 | 2026-12-04 |
+| Закон № 44-РЗ | [44-rz.md](44-rz.md) | 1 | 2026-12-04 |
+| Закон № 45-РЗ | [45-rz.md](45-rz.md) | 1 | 2026-12-04 |
+| Закон № 46-РЗ | [46-rz.md](46-rz.md) | 1 | 2026-12-04 |
 | Закон № 5-РЗ | [5-rz.md](5-rz.md) | 1 | 2026-03-16 |
 | Закон № 54-РЗ | [54-rz.md](54-rz.md) | 0 |  |
 | Закон № 58-РЗ | [58-rz.md](58-rz.md) | 0 |  |
