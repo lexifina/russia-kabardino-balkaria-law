@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:32:35Z",
+ "generated": "2026-12-06T06:20:29Z",
  "latest": {
   "pravo-kabardino-balkaria|russia/kabardino-balkaria/acts": {
    "attempt": 1,
@@ -13,36 +13,25 @@
    },
    "census": {
     "checked": 657,
-    "current": 651,
+    "current": 657,
     "gone": 0,
-    "held": 651,
-    "newest_in_repo": "2026-12-01",
-    "pending": 6,
-    "repo": 651,
+    "held": 657,
+    "newest_in_repo": "2026-12-04",
+    "pending": 0,
+    "repo": 657,
     "source_in_scope": 657
    },
-   "check_id": "ru-pravo-kabardino-balkaria-20261205T053659Z",
-   "commits": {
-    "count": 2,
-    "from": "e1b8bfd47d33febc83ac6112e60fe7e8f40a2085",
-    "to": "08b992e34d105b440bf31cebce0ca52229e12893"
-   },
+   "check_id": "ru-pravo-kabardino-balkaria-20261206T053519Z",
+   "commits": null,
    "corpus": "russia/kabardino-balkaria/acts",
    "error": null,
-   "finished": "2026-12-05T05:37:42Z",
+   "finished": "2026-12-06T05:35:44Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region07: 657 law-type documents listed (every page read); 651 held here; 6 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region07: 657 law-type documents listed (every page read); 657 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "0700202612040002",
-     "0700202612040003",
-     "0700202612040004",
-     "0700202612040005",
-     "0700202612040006",
-     "0700202612040008"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -50,33 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "0700202612040002",
-     "0700202612040003",
-     "0700202612040004",
-     "0700202612040005",
-     "0700202612040006",
-     "0700202612040008"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "657 law-type documents in block region07; newest published 2026-12-04",
    "source": "pravo-kabardino-balkaria",
-   "started": "2026-12-05T05:36:59Z",
+   "started": "2026-12-06T05:35:19Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261205-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
