@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Kabardino-Balkarian Republic: Official Internet Portal of Legal Information (region07) · `russia/kabardino-balkaria/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-06 05:35 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-07 05:32 UTC**.
 - Acts held here: 657; current at the source: 657; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
