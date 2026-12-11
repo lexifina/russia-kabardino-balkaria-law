@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kabardino-Balkarian Republic only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:14 UTC, Kabardino-Balkarian Republic: Official Internet Portal of Legal Information (region07): 7 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:04 UTC, Kabardino-Balkarian Republic: Official Internet Portal of Legal Information (region07): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Kabardino-Balkarian Republic: Official Internet Portal of Legal Information (region07)](http://publication.pravo.gov.ru/documents/block/region07) | `zakony-<year>/` | daily | 2026-12-10 00:14 UTC | no change | watched |
+| [Kabardino-Balkarian Republic: Official Internet Portal of Legal Information (region07)](http://publication.pravo.gov.ru/documents/block/region07) | `zakony-<year>/` | daily | 2026-12-10 00:14 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:04](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261211t150435z) | pravo-kabardino-balkaria | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:04](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261211t140437z) | pravo-kabardino-balkaria | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:04](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261211t130454z) | pravo-kabardino-balkaria | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:04](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261211t120444z) | pravo-kabardino-balkaria | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:19](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261211t111932z) | pravo-kabardino-balkaria | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:04](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261211t100438z) | pravo-kabardino-balkaria | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:04](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261211t090441z) | pravo-kabardino-balkaria | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:12](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261211t051213z) | pravo-kabardino-balkaria | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:14](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261210t001410z) | pravo-kabardino-balkaria | 7 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:22](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261209t152202z) | pravo-kabardino-balkaria | 7 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:31](checks/2026-12.md#ru-pravo-kabardino-balkaria-20261208t053129z) | pravo-kabardino-balkaria | 7 | 0 | 0 | 0 | 0 (0) | no change | — |
